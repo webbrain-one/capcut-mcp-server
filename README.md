@@ -1,3 +1,5 @@
+
+
 # CapCut MCP Server
 
 A professional Model Context Protocol (MCP) server for **CapCut Pro** video editing automation. This server enables AI assistants and applications to create and edit videos programmatically through CapCut's powerful editing capabilities.
@@ -227,7 +229,9 @@ Add decorative stickers or emojis.
 ```
 
 ### 10. `capcut_save_draft`
-Save the draft to import into CapCut application.
+Save the draft to import into CapCut application. The tool returns a path to a `dfd_` folder that should be copied to your CapCut drafts directory:
+- **Windows**: `C:\Users\<username>\AppData\Local\CapCut\User Data\Projects\Draft Content`
+- **macOS**: `~/Library/Containers/com.lemon.lvpro/Data/Documents/JianyingPro/User Data/Projects/Draft Content`
 
 **Example**:
 ```typescript
